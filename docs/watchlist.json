@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-10T12:30:32Z",
-  "count": 0,
-  "deals": []
+  "generated_at": "2026-12-11T13:12:23Z",
+  "count": 2,
+  "deals": [
+    {
+      "id": "019c5415-b335-70b0-8977-4be74e816e5f",
+      "title": "DEATH STRANDING 2: ON THE BEACH",
+      "shop": "Epic Game Store",
+      "cut": 33,
+      "price": 53460,
+      "regular": 79800,
+      "low": 53460,
+      "currency": "KRW",
+      "url": "https://itad.link/019d06bc-a4ed-732f-b977-7ec477db1903/?app=z0k3td",
+      "thumb": "https://assets.isthereanydeal.com/019c5415-b335-70b0-8977-4be74e816e5f/boxart.jpg?t=1791022209",
+      "banner": "https://assets.isthereanydeal.com/019c5415-b335-70b0-8977-4be74e816e5f/boxart.jpg?t=1791022209",
+      "start": "2026-12-10T18:28:19+01:00",
+      "expiry": "2027-01-07T17:00:00+01:00"
+    },
+    {
+      "id": "018d937f-6ee3-738a-b578-ddd7e9a0d24d",
+      "title": "Hades II",
+      "shop": "Epic Game Store",
+      "cut": 30,
+      "price": 22400,
+      "regular": 32000,
+      "low": 22400,
+      "currency": "KRW",
+      "url": "https://itad.link/018d9591-4f72-72a0-b0c5-80e096ae077f/?app=z0k3td",
+      "thumb": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
+      "banner": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
+      "start": "2026-12-10T18:28:25+01:00",
+      "expiry": "2027-01-07T17:00:00+01:00"
+    }
+  ]
 }
