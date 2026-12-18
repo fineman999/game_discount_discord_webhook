@@ -1,5 +1,13 @@
 {
   "deals": {
+    "018d937f-590c-728b-ac35-38bcff85f086:61": {
+      "cut": 35,
+      "notified_at": "2026-12-18T03:37:19Z",
+      "price_new": 42120,
+      "price_old": 64800,
+      "title": "Elden Ring",
+      "url": "https://itad.link/018d9386-5633-7086-a2fa-f903c6afc45b/?app=z0k3td"
+    },
     "018d937f-6ee3-738a-b578-ddd7e9a0d24d:16": {
       "cut": 30,
       "notified_at": "2026-12-11T13:12:22Z",
@@ -8,6 +16,14 @@
       "title": "Hades II",
       "url": "https://itad.link/018d9591-4f72-72a0-b0c5-80e096ae077f/?app=z0k3td"
     },
+    "018d937f-6ee3-738a-b578-ddd7e9a0d24d:61": {
+      "cut": 40,
+      "notified_at": "2026-12-18T03:37:19Z",
+      "price_new": 19200,
+      "price_old": 32000,
+      "title": "Hades II",
+      "url": "https://itad.link/018f4ed9-4868-701f-a1c9-ff248439e1c8/?app=z0k3td"
+    },
     "019c5415-b335-70b0-8977-4be74e816e5f:16": {
       "cut": 33,
       "notified_at": "2026-12-11T13:12:22Z",
@@ -15,6 +31,14 @@
       "price_old": 79800,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "url": "https://itad.link/019d06bc-a4ed-732f-b977-7ec477db1903/?app=z0k3td"
+    },
+    "019c5415-b335-70b0-8977-4be74e816e5f:61": {
+      "cut": 33,
+      "notified_at": "2026-12-18T03:37:19Z",
+      "price_new": 53470,
+      "price_old": 79800,
+      "title": "DEATH STRANDING 2: ON THE BEACH",
+      "url": "https://itad.link/019d0681-2b27-7053-9488-c2b2bf3e07fc/?app=z0k3td"
     }
   },
   "version": 1
