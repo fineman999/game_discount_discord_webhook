@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-26T04:10:35Z",
+  "generated_at": "2026-12-27T03:52:05Z",
   "count": 5,
   "deals": [
-    {
-      "id": "018d937f-6ee3-738a-b578-ddd7e9a0d24d",
-      "title": "Hades II",
-      "shop": "Steam",
-      "cut": 40,
-      "price": 19200,
-      "regular": 32000,
-      "low": 19200,
-      "currency": "KRW",
-      "url": "https://itad.link/018f4ed9-4868-701f-a1c9-ff248439e1c8/?app=z0k3td",
-      "thumb": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
-      "banner": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
-      "start": "2026-12-17T21:38:27+01:00",
-      "expiry": "2027-01-04T19:00:00+01:00"
-    },
-    {
-      "id": "018d937f-6ee3-738a-b578-ddd7e9a0d24d",
-      "title": "Hades II",
-      "shop": "Epic Game Store",
-      "cut": 30,
-      "price": 22400,
-      "regular": 32000,
-      "low": 19200,
-      "currency": "KRW",
-      "url": "https://itad.link/018d9591-4f72-72a0-b0c5-80e096ae077f/?app=z0k3td",
-      "thumb": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
-      "banner": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
-      "start": "2026-12-10T18:28:25+01:00",
-      "expiry": "2027-01-07T17:00:00+01:00"
-    },
     {
       "id": "018d937f-590c-728b-ac35-38bcff85f086",
       "title": "Elden Ring",
@@ -76,6 +46,36 @@
       "banner": "https://assets.isthereanydeal.com/019c5415-b335-70b0-8977-4be74e816e5f/boxart.jpg?t=1797966343",
       "start": "2026-12-17T21:30:52+01:00",
       "expiry": "2027-01-04T19:00:00+01:00"
+    },
+    {
+      "id": "018d937f-6ee3-738a-b578-ddd7e9a0d24d",
+      "title": "Hades II",
+      "shop": "Steam",
+      "cut": 40,
+      "price": 19200,
+      "regular": 32000,
+      "low": 19200,
+      "currency": "KRW",
+      "url": "https://itad.link/018f4ed9-4868-701f-a1c9-ff248439e1c8/?app=z0k3td",
+      "thumb": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
+      "banner": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
+      "start": "2026-12-17T21:38:27+01:00",
+      "expiry": "2027-01-04T19:00:00+01:00"
+    },
+    {
+      "id": "018d937f-6ee3-738a-b578-ddd7e9a0d24d",
+      "title": "Hades II",
+      "shop": "Epic Game Store",
+      "cut": 30,
+      "price": 22400,
+      "regular": 32000,
+      "low": 19200,
+      "currency": "KRW",
+      "url": "https://itad.link/018d9591-4f72-72a0-b0c5-80e096ae077f/?app=z0k3td",
+      "thumb": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
+      "banner": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
+      "start": "2026-12-10T18:28:25+01:00",
+      "expiry": "2027-01-07T17:00:00+01:00"
     }
   ]
 }
