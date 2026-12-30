@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-29T05:35:05Z",
+  "generated_at": "2026-12-30T04:35:25Z",
   "count": 5,
   "deals": [
-    {
-      "id": "018d937f-590c-728b-ac35-38bcff85f086",
-      "title": "Elden Ring",
-      "shop": "Steam",
-      "cut": 35,
-      "price": 42120,
-      "regular": 64800,
-      "low": 36288,
-      "currency": "KRW",
-      "url": "https://itad.link/018d9386-5633-7086-a2fa-f903c6afc45b/?app=z0k3td",
-      "thumb": "https://assets.isthereanydeal.com/018d937f-590c-728b-ac35-38bcff85f086/boxart.jpg?t=1797577833",
-      "banner": "https://assets.isthereanydeal.com/018d937f-590c-728b-ac35-38bcff85f086/boxart.jpg?t=1797577833",
-      "start": "2026-12-17T19:47:23+01:00",
-      "expiry": "2027-01-04T19:00:00+01:00"
-    },
     {
       "id": "019c5415-b335-70b0-8977-4be74e816e5f",
       "title": "DEATH STRANDING 2: ON THE BEACH",
@@ -76,6 +61,21 @@
       "banner": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/boxart.jpg?t=1790364922",
       "start": "2026-12-10T18:28:25+01:00",
       "expiry": "2027-01-07T17:00:00+01:00"
+    },
+    {
+      "id": "018d937f-590c-728b-ac35-38bcff85f086",
+      "title": "Elden Ring",
+      "shop": "Steam",
+      "cut": 35,
+      "price": 42120,
+      "regular": 64800,
+      "low": 36288,
+      "currency": "KRW",
+      "url": "https://itad.link/018d9386-5633-7086-a2fa-f903c6afc45b/?app=z0k3td",
+      "thumb": "https://assets.isthereanydeal.com/018d937f-590c-728b-ac35-38bcff85f086/boxart.jpg?t=1797577833",
+      "banner": "https://assets.isthereanydeal.com/018d937f-590c-728b-ac35-38bcff85f086/boxart.jpg?t=1797577833",
+      "start": "2026-12-17T19:47:23+01:00",
+      "expiry": "2027-01-04T19:00:00+01:00"
     }
   ]
 }
